@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scene Ledger | Searchable Incident Records from Security Footage</title>
+    <meta
+      name="description"
+      content="Scene Ledger turns security footage into searchable incident records with clip-linked timelines, grounded summaries, and flexible deployment."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-block">
+          <a class="brand" href="index.html">Scene Ledger</a>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="active" href="index.html" aria-current="page">Home</a>
+          <a href="product.html">Product</a>
+          <a class="button nav-cta" href="demo.html">Request a Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container landing-hero">
+          <div class="landing-copy">
+            <h1 class="landing-title">Footage into findings.</h1>
+            <p class="landing-subtitle">
+              Scene Ledger turns security video into searchable incident records, clip-linked
+              timelines, and evidence-ready summaries so teams can find what happened fast without
+              scrubbing through hours of footage.
+            </p>
+          </div>
+
+          <div class="intelligence-stage js-intelligence-stage" aria-hidden="true">
+            <div class="scrub-ruler">
+              <div class="scrub-window">
+                <div class="scrub-track">
+                  <span class="scrub-tick is-active"></span>
+                  <span class="scrub-tick"></span>
+                  <span class="scrub-tick"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="scrub-info">
+              <div class="scrub-copy is-active">
+                <span class="graph-time">10:02 PM</span>
+                <strong>Person enters garage area carrying grocery bags</strong>
+              </div>
+
+              <div class="scrub-copy">
+                <span class="graph-time">10:04 PM</span>
+                <strong>UPS delivery truck approaches the front gate</strong>
+              </div>
+
+              <div class="scrub-copy">
+                <span class="graph-time">10:06 PM</span>
+                <strong>Package removed from entry after drop-off</strong>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container story-band story-private is-reversed">
+          <div class="story-copy">
+            <h2 class="story-title">Video becomes structured events</h2>
+            <p class="story-body">
+              Scene Ledger takes in live camera streams or recorded video, detects meaningful
+              activity, timestamps each moment, and links it back to the source clip. Instead of one
+              long recording, teams get organized events they can review as a usable incident trail.
+            </p>
+          </div>
+
+          <div class="story-visual">
+            <div class="translation-visual" aria-hidden="true">
+              <span class="translation-frame one"></span>
+              <span class="translation-frame two"></span>
+              <span class="translation-frame three"></span>
+              <span class="translation-beam"></span>
+              <span class="translation-event one"></span>
+              <span class="translation-event two"></span>
+              <span class="translation-event three"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container story-band">
+          <div class="story-copy">
+            <h2 class="story-title">Search what happened</h2>
+            <p class="story-body">
+              Instead of dragging through footage minute by minute, teams can start with the
+              question they already have. Look for the person near the garage, the truck at the
+              gate, or when the package disappeared, then open the exact moments that answer it.
+            </p>
+          </div>
+
+          <div class="story-visual">
+            <div class="query-visual" aria-hidden="true">
+              <div class="query-line">
+                <span class="query-phrase">Show me anyone near the garage after 10 PM</span>
+              </div>
+              <div class="query-results">
+                <div class="query-loading">
+                  <span class="query-result one"></span>
+                  <span class="query-result two"></span>
+                  <span class="query-result three"></span>
+                </div>
+
+                <div class="query-answer">
+                  <p class="query-answer-kicker">1 match found</p>
+                  <p class="query-answer-title">10:02 PM • Garage camera</p>
+                  <p class="query-answer-body">Person near garage. Event indexed and linked to the source clip.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container story-band is-reversed">
+          <div class="story-copy">
+            <h2 class="story-title">Produce clearer incident records</h2>
+            <p class="story-body">
+              Related events can be reviewed as a timeline, summarized in plain language, and tied
+              back to the underlying clips. The result is a clearer incident record that is easier
+              to explain, verify, and share with clients, property teams, investigators, or
+              internal stakeholders.
+            </p>
+          </div>
+
+          <div class="story-visual">
+            <div class="clarity-visual" aria-hidden="true">
+              <span class="clarity-boundary"></span>
+
+              <span
+                class="clarity-token circle one"
+                style="--x0: 28%; --y0: 34%; --r0: 0deg; --s0: 0.95; --x1: 39%; --y1: 31%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token circle two"
+                style="--x0: 57%; --y0: 32%; --r0: 0deg; --s0: 0.94; --x1: 45%; --y1: 38%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token circle three"
+                style="--x0: 67%; --y0: 61%; --r0: 0deg; --s0: 0.95; --x1: 39%; --y1: 46%; --r1: 0deg; --s1: 1;"
+              ></span>
+
+              <span
+                class="clarity-token cross one"
+                style="--x0: 44%; --y0: 57%; --r0: 10deg; --s0: 0.95; --x1: 37%; --y1: 62%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token cross two"
+                style="--x0: 61%; --y0: 45%; --r0: -18deg; --s0: 0.94; --x1: 43%; --y1: 56%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token cross three"
+                style="--x0: 24%; --y0: 61%; --r0: 18deg; --s0: 0.95; --x1: 47%; --y1: 67%; --r1: 0deg; --s1: 1;"
+              ></span>
+
+              <span
+                class="clarity-token square one"
+                style="--x0: 35%; --y0: 29%; --r0: 9deg; --s0: 0.95; --x1: 62%; --y1: 39%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token square two"
+                style="--x0: 50%; --y0: 49%; --r0: -12deg; --s0: 0.94; --x1: 72%; --y1: 39%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token square three"
+                style="--x0: 36%; --y0: 68%; --r0: 15deg; --s0: 0.96; --x1: 62%; --y1: 51%; --r1: 0deg; --s1: 1;"
+              ></span>
+              <span
+                class="clarity-token square four"
+                style="--x0: 72%; --y0: 31%; --r0: -8deg; --s0: 0.94; --x1: 72%; --y1: 51%; --r1: 0deg; --s1: 1;"
+              ></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cta-band">
+          <div>
+            <h2>Works with the footage you already have.</h2>
+            <p>
+              Scene Ledger connects to supported camera and NVR streams for ongoing review. Teams can
+              also upload recorded video files for batch processing when real-time monitoring is not
+              required.
+            </p>
+          </div>
+          <div class="cta-row">
+            <a class="button" href="product.html">See Product</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="index.html">Scene Ledger</a>
+          <p>
+            Searchable incident records from live streams and recorded footage, with clip-linked
+            timelines, summaries, and direct access back to source video.
+          </p>
+        </div>
+        <div>
+          <div class="footer-label">Navigate</div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="demo.html">Request a Demo</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-label">Positioning</div>
+          <p>
+            Not another camera system. A practical layer for turning reviewed footage into usable
+            incident records.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

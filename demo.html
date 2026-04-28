@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Request a Demo | Scene Ledger</title>
+    <meta
+      name="description"
+      content="Request a Scene Ledger demo tailored to your review workflow, footage sources, and incident record needs."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-block">
+          <a class="brand" href="index.html">Scene Ledger</a>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="product.html">Product</a>
+          <a class="button nav-cta" href="demo.html" aria-current="page">Request a Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container demo-shell">
+          <div class="demo-copy">
+            <h1 class="product-poster-title">See how Scene Ledger works on your footage.</h1>
+            <p class="product-poster-body">
+              Tell us what kind of footage you review and we will tailor the walkthrough to your
+              workflow, search needs, and the kind of incident record your team needs to produce.
+            </p>
+
+            <div class="demo-brief">
+              <div class="demo-brief-row">
+                <strong>Incident review focus</strong>
+                <p>We can focus on search, timelines, summaries, or batch review depending on how your team reviews incidents.</p>
+              </div>
+              <div class="demo-brief-row">
+                <strong>Deployment context</strong>
+                <p>We can cover cloud, local, or hybrid setups depending on privacy requirements, bandwidth, and scale.</p>
+              </div>
+              <div class="demo-brief-row">
+                <strong>Local setup questions</strong>
+                <p>Mention local requirements in the notes if you want the walkthrough to cover on-prem setup and existing camera infrastructure.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="demo-form-shell">
+            <form class="contact-form demo-form" data-api-base="https://s82.app/pvform/api">
+              <div class="demo-form-grid">
+                <div class="form-field">
+                  <input id="full-name" name="full_name" type="text" autocomplete="name" required>
+                  <label class="field-label" for="full-name">Name</label>
+                </div>
+
+                <div class="form-field">
+                  <input id="company" name="company" type="text" autocomplete="organization" required>
+                  <label class="field-label" for="company">Company</label>
+                </div>
+
+                <div class="form-field">
+                  <select id="role" name="role" required>
+                    <option value="">Select role</option>
+                    <option value="dealer">Dealer</option>
+                    <option value="integrator">Integrator</option>
+                    <option value="installer">Installer</option>
+                    <option value="property-manager">Property Manager</option>
+                    <option value="homeowner">Homeowner</option>
+                    <option value="other">Other</option>
+                  </select>
+                  <label class="field-label" for="role">Role</label>
+                </div>
+
+                <div class="form-field">
+                  <input
+                    id="camera-count"
+                    name="camera_count"
+                    type="text"
+                    placeholder="Approximate number is fine"
+                  >
+                  <label class="field-label" for="camera-count">Camera systems managed</label>
+                </div>
+
+                <div class="form-field">
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                  <label class="field-label" for="email">Email</label>
+                </div>
+
+                <div class="form-field">
+                  <input id="phone" name="phone" type="tel" autocomplete="tel">
+                  <label class="field-label" for="phone">Phone</label>
+                </div>
+
+                <div class="form-field full">
+                  <textarea
+                    id="notes"
+                    name="notes"
+                    placeholder="Tell us about your current setup, camera count, or the kind of walkthrough you want."
+                  ></textarea>
+                  <label class="field-label" for="notes">Notes</label>
+                </div>
+              </div>
+
+              <div class="cta-row">
+                <button class="button" type="submit">Schedule a Demo</button>
+              </div>
+
+              <p class="demo-form-status" aria-live="polite"></p>
+
+              <p class="demo-form-note">
+                Mention your review workflow, deployment questions, or local setup interest in the
+                notes and we will shape the walkthrough around that context.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container demo-support">
+          <div class="demo-support-row">
+            <strong>Tailored walkthrough</strong>
+            <p>
+              We can focus on incident search, clip-linked timelines, summaries, or example records
+              depending on how your team reviews footage today.
+            </p>
+          </div>
+          <div class="demo-support-row">
+            <strong>Deployment clarity</strong>
+            <p>
+              We can explain what fits in the cloud, what can run locally, and how Scene Ledger
+              works alongside existing cameras, NVRs, and review workflows.
+            </p>
+          </div>
+          <div class="demo-support-row">
+            <strong>Operational fit</strong>
+            <p>
+              We can cover managed surveillance, property review, security operations, and batch
+              footage review without changing the form or intake process.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="index.html">Scene Ledger</a>
+          <p>
+            Searchable incident records from live streams and recorded footage, with clip-linked
+            timelines, summaries, and direct access back to source video.
+          </p>
+        </div>
+        <div>
+          <div class="footer-label">Navigate</div>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="product.html">Product</a>
+            <a href="demo.html">Request a Demo</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-label">Positioning</div>
+          <p>
+            Not another camera system. A practical layer for turning reviewed footage into usable
+            incident records.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
